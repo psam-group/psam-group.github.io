@@ -39,6 +39,17 @@ export function FunBio2({ lang }: { lang: "en" | "bg" }) {
       <p className="conference-representatives"><strong>{en ? "PSAM-Group representatives" : "Представители на PSAM-Group"}</strong><br/>{en ? "Assistant Professor Dilyana Doneva, PhD · Assistant Professor Violeta Peeva, PhD" : "Гл. ас. д-р Диляна Донева · Гл. ас. д-р Виолета Пеева"}</p>
       <div className="conference-actions"><a href="https://funbio.bio21.bas.bg/" target="_blank" rel="noreferrer">{en ? "About the conference ↗" : "За конференцията ↗"}</a></div>
     </div>
+    <section className="conference-gallery" aria-labelledby="funbio2-gallery-title">
+      <h4 id="funbio2-gallery-title">{en ? "Moments from the conference" : "Моменти от конференцията"}</h4>
+      <div className="conference-gallery-grid">
+        {[1, 2].map(n => <figure key={n}>
+          <a href={`/conferences/funbio2-2026/poster-session-${n}.jpg`} target="_blank" rel="noreferrer" aria-label={(en ? "Open photo in full size: " : "Отвори снимката в пълен размер: ") + n}>
+            <img src={`/conferences/funbio2-2026/poster-session-${n}.jpg`} width="2048" height="1536" loading="lazy" decoding="async" alt={en ? `Poster session at FunBio2 — photo ${n}` : `Постерна сесия на FunBio2 — снимка ${n}`}/>
+          </a>
+          <figcaption>{en ? "Poster session · View full size ↗" : "Постерна сесия · Виж в пълен размер ↗"}</figcaption>
+        </figure>)}
+      </div>
+    </section>
     {studies.map((study, i) => {
       const base = `/conferences/funbio2-2026/${study.file}`;
       return <div className="conference-card conference-event-poster" key={study.file}>
