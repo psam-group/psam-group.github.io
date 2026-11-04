@@ -832,6 +832,9 @@ footer > a {
 }
 
 /* Conference archive: original posters and bilingual research summaries. */
+.conference-event { border-bottom: 1px solid var(--line); padding-bottom: 70px; margin-bottom: 70px; }
+.conference-event-heading { max-width: 960px; margin-bottom: 44px; }
+.conference-event-poster + .conference-event-poster { margin-top: 56px; }
 .conferences { padding: 110px 4vw; background: #eaf0e7; scroll-margin-top: 24px; }
 .conference-card { display: grid; grid-template-columns: minmax(220px, 0.65fr) minmax(0, 1.35fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
 .conference-poster { display: block; padding: 16px; background: white; border: 1px solid var(--line); box-shadow: 0 12px 35px #10261d0b; }

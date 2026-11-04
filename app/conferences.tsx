@@ -1,3 +1,4 @@
+import { FunBio2 } from "./funbio2";
 const poster = "/conferences/funbio1-2025/wheat-drought-poster.pdf";
 
 export function Conferences({ lang }: { lang: "en" | "bg" }) {
@@ -8,6 +9,7 @@ export function Conferences({ lang }: { lang: "en" | "bg" }) {
       <h2 id="conferences-title">{en ? "Sharing our research." : "Споделяме нашите изследвания."}</h2>
       <p>{en ? "Our contributions to scientific meetings — presentations, posters and research exchange." : "Нашите участия в научни форуми — доклади, постери и обмен на изследователски опит."}</p>
     </div>
+    <FunBio2 lang={lang}/>
     <article className="conference-card">
       <a className="conference-poster" href={poster} target="_blank" rel="noreferrer" aria-label={en ? "View the wheat drought poster (PDF)" : "Преглед на постера за засушаване при пшеница (PDF)"}>
         <img src="/conferences/funbio1-2025/poster-preview.jpg" width="778" height="1000" loading="lazy" alt={en ? "Poster: Different responses to drought in tolerant and sensitive wheat varieties: a comparative analysis" : "Постер: Сравнителен анализ на реакциите към засушаване при толерантен и чувствителен сорт пшеница"}/>
