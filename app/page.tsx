@@ -127,12 +127,13 @@ const publications = [
   },
   {
     year: "2014",
-    month: "November",
-    monthBg: "Ноември",
+    month: "December",
+    monthBg: "Декември",
     type: "Research article",
     typeBg: "Научна статия",
     title: "Deficiency of Some Nutrient Elements in Bean and Maize Plants Analyzed by Luminescent Method",
-    source: "Bulgarian Journal of Agricultural Science 20(1)",
+    source: "Bulgarian Journal of Agricultural Science 20(Supplement 1), 24–30",
+    url: "https://agriacad.eu/ojs/index.php/bjas/article/view/6986",
   },
 ];
 
